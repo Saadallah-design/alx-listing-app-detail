@@ -2,7 +2,7 @@
 import { PROPERTYLISTINGSAMPLE } from "@/constants";
 import Image from "next/image";
 import React from "react";
-import HeroSection from "../public/assets/img/HeroSection.png";
+import HeroSection from "../public/assets/img/HeroSection.jpg";
 
 export default function Home() {
   const filters = ["Top Villa", "Self Checkin", "Free WiFi", "Luxury", "Pet Friendly"];

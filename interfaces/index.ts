@@ -1,7 +1,17 @@
 import { StaticImageData } from "next/image";
 
+
+interface PropertySpecs {
+  numBeds: number;
+  numBaths: number;
+  maxGuests: number;
+}
+
 interface thumbimageProps {
-  image: StaticImageData | string; // 👈 for static imports
+  image: StaticImageData | string;
+  width: number;
+  height: number;
+  alt: string;
 }
 
 export interface PropertyProps {
@@ -20,6 +30,15 @@ export interface PropertyProps {
     occupants: string;
   };
   thumbimageProps: thumbimageProps;
-//   image: string;
-  discount: string;
+  discount?: string;
+  description: string;
+  specs: PropertySpecs;
+  host: {
+    name: string;
+    avatarUrl: string; // For the Review/Host sections
+    isSuperhost: boolean;
+  };
+}
+export interface PropertyListingProps {
+  properties: PropertyProps[];
 }
